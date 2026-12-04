@@ -1,4 +1,4 @@
-# Students & Companies
+# Students & Companies: Requirements and Design
 
 Project for the Software Engineering 2 course at Politecnico di Milano. The project specifies and designs Students & Companies, a microservice-based internship platform, developed as UML and Alloy models. The repository contains the Requirements Analysis and Specification Document and the Design Document.
 
